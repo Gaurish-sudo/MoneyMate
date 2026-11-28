@@ -6,8 +6,7 @@
 
   **Live Application:** https://finance-bot-t34l.onrender.com
 
-  **GitHub Repository:** https://github.com/24-amit/Finance-Bot
-
+  **GitHub Repository:**https://github.com/Gaurish-sudo/MoneyMate
 </p>
 
 ---
